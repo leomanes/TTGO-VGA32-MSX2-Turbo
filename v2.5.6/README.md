@@ -1,12 +1,11 @@
 # fMSX2+ Version 2.5.6 - ESP32 / TTGO VGA32-V1.4
-<br>
-<img src="/v2.5.6/fmsx.jpg">
-<br>
+<H3>
 A tiny MSX1, MSX2 and MSX2+ emulator (fMSX core by Marat Fayzullin) running on a LilyGO TTGO VGA32 v1.4<br>
-VGA out, PS/2 keyboard, microSD. It can boot to the Game Menu, MSX-Basic, MSX-DOS or NEXTOR.<br>
-<br>
+VGA out, PS/2 keyboard, File-Hunter wifi access, micro-SD, turbo mode, MIDI out and PSG>MIDI conversion.<br>
+It can boot to the Game Menu, MSX-Basic, MSX-DOS or NEXTOR.</H3>
 
----
+<img src="/v2.5.6/fmsx.jpg">
+
 
 The TTGO-ESP-VGA32 can barely run the fMSX2+ core so if you find a game that seems slow you can use:<br>
 Frameskip->F8 / Turbo->F10 to try to speed things up a little, but in general games run properly.
